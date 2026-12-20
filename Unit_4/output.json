@@ -1,0 +1,61 @@
+{
+    "threshold": 60,
+    "students": [
+        {
+            "ID": 1,
+            "Name": "Aarav",
+            "Branch": "CSE",
+            "Score": 82.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Diya",
+            "Branch": "ECE",
+            "Score": 74.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Isha",
+            "Branch": "ME",
+            "Score": 91.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 6,
+            "Name": "Sneha",
+            "Branch": "CSE",
+            "Score": 67.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Meera",
+            "Branch": "IT",
+            "Score": 88.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 9,
+            "Name": "Arjun",
+            "Branch": "IT",
+            "Score": 72.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Tanya",
+            "Branch": "ME",
+            "Score": 63.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": 11,
+            "Name": "Nikhil",
+            "Branch": "ECE",
+            "Score": 79.0,
+            "Status": "Pass"
+        }
+    ]
+}
